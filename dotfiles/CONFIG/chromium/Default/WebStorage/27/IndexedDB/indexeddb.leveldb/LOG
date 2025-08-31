@@ -1,0 +1,13 @@
+2025/08/08-19:20:34.644 a38 Reusing MANIFEST /home/shadoz/.config/chromium/Default/WebStorage/27/IndexedDB/indexeddb.leveldb/MANIFEST-000001
+2025/08/08-19:20:34.647 a38 Recovering log #7
+2025/08/08-19:20:34.648 a38 Reusing old log /home/shadoz/.config/chromium/Default/WebStorage/27/IndexedDB/indexeddb.leveldb/000007.log 
+2025/08/08-19:20:36.765 a4e Level-0 table #11: started
+2025/08/08-19:20:36.782 a4e Level-0 table #11: 2516 bytes OK
+2025/08/08-19:20:36.793 a4e Delete type=0 #7
+2025/08/08-19:20:36.794 a4c Manual compaction at level-0 from '\x00\x06\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at '\x00\x06\x00\x00\x05' @ 225 : 1
+2025/08/08-19:20:36.794 a4c Compacting 1@0 + 1@1 files
+2025/08/08-19:20:36.814 a4c Generated table #12@0: 74 keys, 1627 bytes
+2025/08/08-19:20:36.814 a4c Compacted 1@0 + 1@1 files => 1627 bytes
+2025/08/08-19:20:36.818 a4c compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/08-19:20:36.819 a4c Delete type=2 #11
+2025/08/08-19:20:36.831 a4c Manual compaction at level-0 from '\x00\x06\x00\x00\x05' @ 225 : 1 .. '\x00\x07\x00\x00\x00' @ 0 : 0; will stop at (end)

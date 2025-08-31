@@ -1,0 +1,7 @@
+2025/08/10-17:03:15.588 92f Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_app.hackthebox.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/10-17:03:15.588 92f Recovering log #3
+2025/08/10-17:03:15.591 92f Reusing old log /home/shadoz/.config/chromium/Default/IndexedDB/https_app.hackthebox.com_0.indexeddb.leveldb/000003.log 
+2025/08/10-17:14:16.832 930 Level-0 table #5: started
+2025/08/10-17:14:16.835 930 Level-0 table #5: 835 bytes OK
+2025/08/10-17:14:16.838 930 Delete type=0 #3
+2025/08/10-17:14:16.838 930 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

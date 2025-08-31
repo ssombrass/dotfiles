@@ -1,0 +1,21 @@
+2025/08/14-17:44:01.411 7fb Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/14-17:44:01.411 7fb Recovering log #172
+2025/08/14-17:44:01.491 7fb Reusing old log /home/shadoz/.config/chromium/Default/IndexedDB/https_www.youtube.com_0.indexeddb.leveldb/000172.log 
+2025/08/14-17:45:30.582 7fa Level-0 table #177: started
+2025/08/14-17:45:30.622 7fa Level-0 table #177: 1544449 bytes OK
+2025/08/14-17:45:30.628 7fa Delete type=0 #172
+2025/08/14-17:50:14.753 7fa Compacting 1@1 + 1@2 files
+2025/08/14-17:50:14.789 7fa Generated table #178@1: 1909 keys, 100949 bytes
+2025/08/14-17:50:14.789 7fa Compacted 1@1 + 1@2 files => 100949 bytes
+2025/08/14-17:50:14.791 7fa compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/14-17:50:14.792 7fa Delete type=2 #177
+2025/08/14-17:50:14.792 7fa Delete type=2 #174
+2025/08/14-18:39:23.780 7fa Level-0 table #180: started
+2025/08/14-18:39:23.801 7fa Level-0 table #180: 1392001 bytes OK
+2025/08/14-18:39:23.806 7fa Delete type=0 #176
+2025/08/14-18:43:57.243 7fb Compacting 1@1 + 1@2 files
+2025/08/14-18:43:57.285 7fb Generated table #181@1: 1977 keys, 105819 bytes
+2025/08/14-18:43:57.285 7fb Compacted 1@1 + 1@2 files => 105819 bytes
+2025/08/14-18:43:57.288 7fb compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/14-18:43:57.289 7fb Delete type=2 #178
+2025/08/14-18:43:57.289 7fb Delete type=2 #180

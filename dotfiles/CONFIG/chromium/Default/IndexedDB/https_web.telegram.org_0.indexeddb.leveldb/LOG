@@ -1,0 +1,6 @@
+2025/08/11-18:59:51.646 750 Creating DB /home/shadoz/.config/chromium/Default/IndexedDB/https_web.telegram.org_0.indexeddb.leveldb since it was missing.
+2025/08/11-18:59:51.655 750 Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_web.telegram.org_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/11-18:59:52.212 752 Level-0 table #5: started
+2025/08/11-18:59:52.227 752 Level-0 table #5: 22480 bytes OK
+2025/08/11-18:59:52.230 752 Delete type=0 #3
+2025/08/11-18:59:52.230 752 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

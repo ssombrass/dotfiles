@@ -1,0 +1,6 @@
+2025/08/03-22:33:41.959 792 Creating DB /home/shadoz/.config/chromium/Default/IndexedDB/https_www.usevia.app_0.indexeddb.leveldb since it was missing.
+2025/08/03-22:33:41.967 792 Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_www.usevia.app_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/03-22:34:18.228 792 Level-0 table #5: started
+2025/08/03-22:34:18.230 792 Level-0 table #5: 809 bytes OK
+2025/08/03-22:34:18.235 792 Delete type=0 #3
+2025/08/03-22:34:18.235 792 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

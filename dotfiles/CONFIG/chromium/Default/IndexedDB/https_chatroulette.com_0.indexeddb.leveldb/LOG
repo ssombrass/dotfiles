@@ -1,0 +1,18 @@
+2025/08/09-13:30:12.457 71f Creating DB /home/shadoz/.config/chromium/Default/IndexedDB/https_chatroulette.com_0.indexeddb.leveldb since it was missing.
+2025/08/09-13:30:12.476 71f Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_chatroulette.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/09-13:30:12.752 71f Level-0 table #5: started
+2025/08/09-13:30:12.759 71f Level-0 table #5: 1448 bytes OK
+2025/08/09-13:30:12.770 71f Delete type=0 #3
+2025/08/09-13:30:12.775 71f Manual compaction at level-0 from '\x00\x01\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x02\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/09-13:30:29.580 71f Level-0 table #7: started
+2025/08/09-13:30:29.586 71f Level-0 table #7: 3848 bytes OK
+2025/08/09-13:30:29.592 71f Delete type=0 #4
+2025/08/09-13:30:29.595 71f Manual compaction at level-0 from (begin) .. (end); will stop at (end)
+2025/08/09-13:30:29.595 71f Manual compaction at level-1 from (begin) .. (end); will stop at '\x00\x03\x01\x02\x014\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x001\x000\x003\x006\x003\x007\x008\x003\x009\x003\x007\x007\x008\x00:\x00w\x00e\x00b\x00:\x006\x004\x00c\x005\x000\x002\x00e\x00b\x001\x00d\x000\x00d\x000\x006\x00e\x002\x003\x008\x008\x00d\x00a\x00b' @ 122 : 1
+2025/08/09-13:30:29.595 71f Compacting 1@1 + 1@2 files
+2025/08/09-13:30:29.598 71f Generated table #8@1: 35 keys, 2665 bytes
+2025/08/09-13:30:29.598 71f Compacted 1@1 + 1@2 files => 2665 bytes
+2025/08/09-13:30:29.604 71f compacted to: files[ 0 0 1 0 0 0 0 ]
+2025/08/09-13:30:29.605 71f Delete type=2 #5
+2025/08/09-13:30:29.606 71f Delete type=2 #7
+2025/08/09-13:30:29.608 71f Manual compaction at level-1 from '\x00\x03\x01\x02\x014\x00[\x00D\x00E\x00F\x00A\x00U\x00L\x00T\x00]\x00!\x001\x00:\x001\x000\x003\x006\x003\x007\x008\x003\x009\x003\x007\x007\x008\x00:\x00w\x00e\x00b\x00:\x006\x004\x00c\x005\x000\x002\x00e\x00b\x001\x00d\x000\x00d\x000\x006\x00e\x002\x003\x008\x008\x00d\x00a\x00b' @ 122 : 1 .. (end); will stop at (end)

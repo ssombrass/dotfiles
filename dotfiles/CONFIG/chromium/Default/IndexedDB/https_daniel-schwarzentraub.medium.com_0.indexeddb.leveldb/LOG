@@ -1,0 +1,6 @@
+2025/08/08-20:09:16.334 a38 Creating DB /home/shadoz/.config/chromium/Default/IndexedDB/https_daniel-schwarzentraub.medium.com_0.indexeddb.leveldb since it was missing.
+2025/08/08-20:09:16.340 a38 Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_daniel-schwarzentraub.medium.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/08-20:09:59.397 a39 Level-0 table #5: started
+2025/08/08-20:09:59.401 a39 Level-0 table #5: 23363 bytes OK
+2025/08/08-20:09:59.405 a39 Delete type=0 #3
+2025/08/08-20:09:59.405 a39 Manual compaction at level-0 from (begin) .. (end); will stop at (end)

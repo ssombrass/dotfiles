@@ -1,0 +1,1 @@
+/home/shadoz/.config/omarchy/current/theme/neovim.lua

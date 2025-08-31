@@ -1,0 +1,10 @@
+2025/08/11-18:15:55.050 750 Creating DB /home/shadoz/.config/chromium/Default/IndexedDB/https_app.hubspot.com_0.indexeddb.leveldb since it was missing.
+2025/08/11-18:15:55.059 750 Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_app.hubspot.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/11-18:16:01.462 761 Level-0 table #5: started
+2025/08/11-18:16:01.470 761 Level-0 table #5: 7271 bytes OK
+2025/08/11-18:16:01.474 761 Delete type=0 #3
+2025/08/11-18:16:01.478 750 Manual compaction at level-0 from '\x00\x04\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x05\x00\x00\x00' @ 0 : 0; will stop at (end)
+2025/08/11-18:16:01.479 750 Level-0 table #7: started
+2025/08/11-18:16:01.486 750 Level-0 table #7: 519 bytes OK
+2025/08/11-18:16:01.493 750 Delete type=0 #4
+2025/08/11-18:16:01.498 750 Manual compaction at level-0 from '\x00\x05\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x06\x00\x00\x00' @ 0 : 0; will stop at (end)

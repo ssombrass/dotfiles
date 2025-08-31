@@ -1,0 +1,14 @@
+2025/08/10-17:14:25.299 943 Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_monkeytype.com_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/10-17:14:25.305 943 Recovering log #33
+2025/08/10-17:14:25.306 943 Reusing old log /home/shadoz/.config/chromium/Default/IndexedDB/https_monkeytype.com_0.indexeddb.leveldb/000033.log 
+2025/08/10-17:14:25.308 943 Delete type=2 #31
+2025/08/10-17:14:25.501 931 Level-0 table #38: started
+2025/08/10-17:14:25.506 931 Level-0 table #38: 3197 bytes OK
+2025/08/10-17:14:25.510 931 Delete type=0 #33
+2025/08/10-17:14:25.510 92f Manual compaction at level-0 from '\x00\x0f\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at '\x00\x0f\x00\x00\x05' @ 810 : 1
+2025/08/10-17:14:25.511 92f Compacting 1@0 + 1@1 files
+2025/08/10-17:14:25.515 92f Generated table #39@0: 54 keys, 2006 bytes
+2025/08/10-17:14:25.517 92f Compacted 1@0 + 1@1 files => 2006 bytes
+2025/08/10-17:14:25.522 92f compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/10-17:14:25.523 92f Delete type=2 #38
+2025/08/10-17:14:25.524 92f Manual compaction at level-0 from '\x00\x0f\x00\x00\x05' @ 810 : 1 .. '\x00\x10\x00\x00\x00' @ 0 : 0; will stop at (end)

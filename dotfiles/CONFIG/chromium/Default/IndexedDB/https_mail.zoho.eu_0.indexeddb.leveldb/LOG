@@ -1,0 +1,14 @@
+2025/08/23-12:07:04.952 735 Reusing MANIFEST /home/shadoz/.config/chromium/Default/IndexedDB/https_mail.zoho.eu_0.indexeddb.leveldb/MANIFEST-000001
+2025/08/23-12:07:04.952 735 Recovering log #81
+2025/08/23-12:07:04.953 735 Reusing old log /home/shadoz/.config/chromium/Default/IndexedDB/https_mail.zoho.eu_0.indexeddb.leveldb/000081.log 
+2025/08/23-12:07:04.953 735 Delete type=2 #79
+2025/08/23-12:07:04.972 736 Level-0 table #86: started
+2025/08/23-12:07:04.975 736 Level-0 table #86: 1530 bytes OK
+2025/08/23-12:07:04.978 736 Delete type=0 #81
+2025/08/23-12:07:04.978 735 Manual compaction at level-0 from '\x00\x17\x00\x00\x00' @ 72057594037927935 : 1 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at '\x00\x17\x01\x02\x01\x03\x00k\x00e\x00y' @ 1993 : 1
+2025/08/23-12:07:04.978 735 Compacting 1@0 + 1@1 files
+2025/08/23-12:07:04.982 735 Generated table #87@0: 31 keys, 666 bytes
+2025/08/23-12:07:04.982 735 Compacted 1@0 + 1@1 files => 666 bytes
+2025/08/23-12:07:04.984 735 compacted to: files[ 0 1 1 0 0 0 0 ]
+2025/08/23-12:07:04.984 735 Delete type=2 #86
+2025/08/23-12:07:04.985 735 Manual compaction at level-0 from '\x00\x17\x01\x02\x01\x03\x00k\x00e\x00y' @ 1993 : 1 .. '\x00\x18\x00\x00\x00' @ 0 : 0; will stop at (end)

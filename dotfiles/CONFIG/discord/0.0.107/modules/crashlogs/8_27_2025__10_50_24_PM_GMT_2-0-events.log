@@ -1,0 +1,14 @@
+8/27/2025, 10:50:24 PM GMT+2 0: 
+
+----------------------------------------------
+8/27/2025, 10:50:24 PM GMT+2 1: Discord starting: {"releaseChannel":"stable","version":"0.0.107"}, modulepath: /home/shadoz/.config/discord/0.0.107/modules
+8/27/2025, 10:50:24 PM GMT+2 2: ✅ webContents.created web1 ""
+8/27/2025, 10:50:24 PM GMT+2 3: ✅ window.created win1 "discord"
+8/27/2025, 10:50:24 PM GMT+2 4: ✅ webContents.did-finish-load web1
+8/27/2025, 10:51:01 PM GMT+2 5: ✅ webContents.created web2 ""
+8/27/2025, 10:51:01 PM GMT+2 6: ✅ window.created win2 "Discord"
+8/27/2025, 10:51:03 PM GMT+2 7: ✅ webContents.did-finish-load web2
+8/27/2025, 10:51:05 PM GMT+2 8: window.close win1
+8/27/2025, 10:51:05 PM GMT+2 9: webContents.destroyed web1
+8/27/2025, 10:51:05 PM GMT+2 10: window.closed win1
+8/27/2025, 11:02:56 PM GMT+2 11: window.close win2
